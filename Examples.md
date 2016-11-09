@@ -34,6 +34,18 @@ VWS::getTarget('9150c85aba8a4105b0d1a79f00db9e03');
 ]
 ```
 
+## Update Target
+```php
+VWS::updateTarget('c351ccbd3ed94cc1bd79a95fcb67c771', ['name' => 'fancy_name']);
+```
+=>
+```php
+[                                                                                           
+  "status" => 200,                                                                          
+  "body" => '{"result_code":"Success","transaction_id":"668028a01b8b4fb88f1d4d821d36d451"}',
+]     
+```
+
 ## Get Duplicates
 ```php
 VWS::getDuplicates('9150c85aba8a4105b0d1a79f00db9e03');
