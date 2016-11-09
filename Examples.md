@@ -61,3 +61,39 @@ VWS::getDuplicates('9150c85aba8a4105b0d1a79f00db9e03');
     "body" => '{"result_code":"Success","transaction_id":"5130420a63bc4827b36d7ddbd6333a8c","similar_targets":["23ac317d8b52471782022be82084ff85","7cdc64496d0440a3b99c87fa1693ac29"]}',
 ]
 ```
+
+## Delete Target
+```php
+VWS::deleteTarget('c351ccbd3ed94cc1bd79a95fcb67c771');
+```
+=>
+```php
+[
+    "status" => 200,
+    "body" => '{"result_code":"Success","transaction_id":"45b3ae592eaa439eb9c2a89def5311d7"}',
+]
+```
+
+## Get Database Summary
+```php
+VWS::getDatabaseSummary();
+```
+=>
+```php
+[
+    "status" => 200,
+    "body" => '{"name":"Development","result_code":"Success","transaction_id":"54d43d05bdb0499088d94a5aa0ce30c6","active_images":5,"inactive_images":0,"failed_images":0,"processing_images":0,"target_quota":1000,"request_quota":10000,"reco_threshold":1000,"request_usage":9,"total_recos":0,"current_month_recos":0,"previous_month_recos":0}',
+]   
+```
+
+## Get Target Summary
+```php
+VWS::getTargetSummary('9150c85aba8a4105b0d1a79f00db9e03');
+```
+=>
+```php
+[
+    "status" => 200,
+    "body" => '{"status":"success","result_code":"Success","transaction_id":"d1489350ffac4da8a6eb910fcf2c7979","database_name":"Development","target_name":"new_name","upload_date":"2016-10-27","active_flag":true,"tracking_rating":5,"total_recos":0,"current_month_recos":0,"previous_month_recos":0}',
+]    
+```
