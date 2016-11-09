@@ -1,6 +1,10 @@
 ## Add Target
 ```php
-VWS::addTarget(['name' => 'my_new_target', 'width' => 320, 'path' => public_path('storage/IMG_2738.jpg')]);
+VWS::addTarget([
+    'name' => 'my_new_target', 
+    'width' => 320, 
+    'path' => public_path('storage/IMG_2738.jpg')
+    ]);   
 ```
 =>
 ```php
