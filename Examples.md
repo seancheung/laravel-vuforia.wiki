@@ -113,6 +113,10 @@ Eyesar\Vuforia\Target {
   +metadata: null,     
 } 
 ```
+```php
+VWS::addTarget($target);
+VWS::updateTarget('9150c85aba8a4105b0d1a79f00db9e03', $target);
+```
 
 ## HTTP Errors
 ```php
