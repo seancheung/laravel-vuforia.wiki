@@ -113,6 +113,8 @@ VWS::getTargetSummary('9150c85aba8a4105b0d1a79f00db9e03');
     "body" => '{"result_code":"TargetNameExist","transaction_id":"a1b9bc59968341f7bef875d86573401f"}',
 ]    
 ```
+
+
 ```php
 VWS::addTarget(['name' => 'hahah', 'width' => 320, 'image' => 'x0']);
 ```
@@ -133,6 +135,7 @@ VWS::addTarget([]);
 Exception with message 'Target name is required'
 ```
 
+
 ```php
 VWS::addTarget(['name' => 'hahah']);
 ```
@@ -141,6 +144,7 @@ VWS::addTarget(['name' => 'hahah']);
 Exception with message 'Target width is required'
 ```
 
+
 ```php
 VWS::addTarget(['name' => 'hahah', 'width' => 320]);
 ```
@@ -148,6 +152,7 @@ VWS::addTarget(['name' => 'hahah', 'width' => 320]);
 ```
 Exception with message 'Target image is required'
 ```
+
 
 ```php
 VWS::addTarget(['name' => 'hahah', 'width' => 320, 'path' => 'path']);
