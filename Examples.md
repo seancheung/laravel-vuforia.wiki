@@ -98,6 +98,22 @@ VWS::getTargetSummary('9150c85aba8a4105b0d1a79f00db9e03');
 ]    
 ```
 
+## Use Target Class
+```php
+$target = new Eyesar\Vuforia\Target;
+$target->name = 'hello';
+```
+=>
+```
+Eyesar\Vuforia\Target {
+  +name: "hello",      
+  +width: null,        
+  +image: null,        
+  +active: null,       
+  +metadata: null,     
+} 
+```
+
 ## HTTP Errors
 ```php
 [
