@@ -3,10 +3,18 @@
 
 If you are on your way building a CMS which consumes VWS, this package makes it easier.
 
+## Installation
+
+## Examples
+
 ## Getting Started
 
 ## Queue and Jobs
 
 ## Not using Laravel?
 
+## Official API Reference
+
 ## Tips
+
+## FAQ
