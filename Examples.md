@@ -97,3 +97,52 @@ VWS::getTargetSummary('9150c85aba8a4105b0d1a79f00db9e03');
     "body" => '{"status":"success","result_code":"Success","transaction_id":"d1489350ffac4da8a6eb910fcf2c7979","database_name":"Development","target_name":"new_name","upload_date":"2016-10-27","active_flag":true,"tracking_rating":5,"total_recos":0,"current_month_recos":0,"previous_month_recos":0}',
 ]    
 ```
+
+## HTTP Errors
+```php
+[
+    "status" => 500,
+    "body" => "Unable to connect to tls://vws.vuforia.com:443. Error: php_network_getaddresses: getaddrinfo failed: This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server. ",
+]
+```
+
+## Errors from Vuforia Server
+```php
+[
+    "status" => 403,
+    "body" => '{"result_code":"TargetNameExist","transaction_id":"a1b9bc59968341f7bef875d86573401f"}',
+]    
+```
+```php
+VWS::addTarget(['name' => 'hahah', 'width' => 320, 'image' => 'x0']);
+```
+=>
+```php
+[
+    "status" => 422,
+    "body" => '{"result_code":"BadImage","transaction_id":"d8029001a0804cfa9e3e20d15f3ecac4"}',
+]      
+```
+
+## Exceptions
+```php
+VWS::addTarget([]);
+```
+=>
+```
+Exception with message 'Target name is required'
+```
+```php
+VWS::addTarget(['name' => 'hahah']);
+```
+=>
+```
+Exception with message 'Target width is required'
+```
+```php
+VWS::addTarget(['name' => 'hahah', 'width' => 320]);
+```
+=>
+```
+Exception with message 'Target image is required'
+```
