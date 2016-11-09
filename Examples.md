@@ -132,6 +132,7 @@ VWS::addTarget([]);
 ```
 Exception with message 'Target name is required'
 ```
+
 ```php
 VWS::addTarget(['name' => 'hahah']);
 ```
@@ -139,10 +140,19 @@ VWS::addTarget(['name' => 'hahah']);
 ```
 Exception with message 'Target width is required'
 ```
+
 ```php
 VWS::addTarget(['name' => 'hahah', 'width' => 320]);
 ```
 =>
 ```
 Exception with message 'Target image is required'
+```
+
+```php
+VWS::addTarget(['name' => 'hahah', 'width' => 320, 'path' => 'path']);
+```
+=>
+```
+VWS::addTarget(['name' => 'hahah', 'width' => 320, 'path' => 'path'])
 ```
